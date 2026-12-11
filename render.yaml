@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: null-online
+    runtime: python
+    plan: free
+    buildCommand: python -m py_compile server.py
+    startCommand: python server.py
+    healthCheckPath: /health
+    numInstances: 1
